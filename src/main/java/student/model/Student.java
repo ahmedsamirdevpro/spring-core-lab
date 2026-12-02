@@ -1,5 +1,8 @@
 package student.model;
 
+import org.springframework.stereotype.Component;
+
+//@Component
 public class Student {
 
     private final Long id;

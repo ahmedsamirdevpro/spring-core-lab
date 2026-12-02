@@ -1,9 +1,10 @@
 package student.repository;
 
+import org.springframework.stereotype.Repository;
 import student.model.Student;
-
 import java.util.List;
 
+@Repository("studentRepository")
 public class StudentRepository {
 
     public List<Student> findAll() {
